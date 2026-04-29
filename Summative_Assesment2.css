@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Gemunu+Libre:wght@200..800&family=Orbitron:wght@400..900&family=Unica+One&display=swap');
+
+body {
+    height: 300vh;
+    width: 100vw;
+    background-color: var(--Primary-color);
+    background-image:
+        linear-gradient(rgba(0, 0, 128, 0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 128, 0.08) 1px, transparent 1px);
+    background-size: 48px 48px;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+:root{
+    --Primary-color: #f5f3ee;
+    --Card-Color: rgba(255,255,255,0.90);
+    --ring-navy: #1a1a5e;
+    --ring-rust: #c75c2e;
+    --ring-mustard: #d4a23c;
+    --ring-teal: #3a7a7a;
+    --ring-plum: #6b3d6b;
+    --ring-coral: #e07856;
+}
+
+
+.Concentric_Ring{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 300vh;
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+.intro {
+    background-color: var(--Primary-color);
+    height: 100vh;
+    width: 100vw;
+    font-family: "Unica One", sans-serif;
+    font-size: 6rem;
+    position: absolute;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 100;
+    
+    opacity: 1;
+}
+
+#scroll-hint {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Gemunu Libre", sans-serif;
+    font-weight: 300;
+    font-size: 0.85rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: navy;
+    z-index: 50;
+    pointer-events: none;
+    animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes scrollPulse {
+    0%, 100% {
+        text-shadow:
+            0 0 4px rgba(0, 0, 128, 0.4),
+            0 0 12px rgba(0, 0, 128, 0.25),
+            0 0 24px rgba(0, 0, 128, 0.15);
+        opacity: 0.85;
+    }
+    50% {
+        text-shadow:
+            0 0 8px rgba(0, 0, 128, 0.7),
+            0 0 20px rgba(0, 0, 128, 0.45),
+            0 0 36px rgba(0, 0, 128, 0.25);
+        opacity: 1;
+    }
+}
+
+#Tagline {
+    font-family: "Gemunu Libre", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 300;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: navy;
+    margin-top: 1.5rem;
+    opacity: 0.75;
+}
+
+#Title {
+    width: 70vw;
+    font-family: "Unica One", sans-serif;
+    font-size: 6rem;
+    line-height: 0.85;
+    color: navy;
+    border-bottom: 0.125rem navy solid;
+    padding-bottom: 1.5rem;
+}
+
+
+.mission-params {
+    position: absolute;
+    top: 100vh;          
+    right: 6vw;
+    width: 320px;
+    z-index: 5;
+    background: var(--Card-Color);
+    border: 1px solid navy;
+    border-radius: 6px;
+    padding: 1.4rem 1.6rem;
+    font-family: "Gemunu Libre", sans-serif;
+}
+
+.mp-section-label {
+    font-family: "Gemunu Libre", sans-serif;
+    font-weight: 300;
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: navy;
+    margin-bottom: 0.9rem;
+    border-bottom: 1px solid navy;
+    padding-bottom: 0.5rem;
+}
+
+.mp-data-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(0, 0, 128, 0.2);
+}
+
+.mp-data-row:last-child {
+    border-bottom: none;
+}
+
+.mp-data-label {
+    font-family: "Gemunu Libre", sans-serif;
+    font-weight: 300;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: navy;
+    opacity: 0.7;
+}
+
+.mp-data-value {
+    font-family: "Unica One", sans-serif;
+    font-size: 1rem;
+    color: navy;
+    letter-spacing: 0.03em;
+}
+
+#window_1{
+    height: 100vh;
+    width: 100vw;
+    position: relative;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+#window_2{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+#window_3{
+    height: 100vh;
+    width: 100vw;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+
+model-viewer{
+    width: 160px;
+    height: 160px;
+    padding: 3px;
+    border: #000 solid 0.20rem;
+    border-radius: 0.5rem;
+}
+
+#content_1{
+    width:86vw;
+    height:25vh;
+    background-color: var(--Card-Color);
+    border: #000 solid 0.125rem;
+    border-radius: 12px;
+    translate: -20%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-family: "Gemunu Libre", sans-serif;
+}
+
+#content_2{
+    width: 86vw;
+    height: 25vh;
+    background-color: var(--Card-Color);
+    border: #000 solid 0.125rem;
+    border-radius: 12px;
+    translate: 20%;
+    display: flex;
+    justify-content: flex-start; 
+    align-items: center;
+}
+
+#content_3{
+    width:86vw;
+    height:25vh;
+    background-color: var(--Card-Color);
+    border: #000 solid 0.125rem;
+    border-radius: 12px;
+    translate: -20%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#content_1 h1, #content_2 h1, #content_3 h1 {
+    font-family: "Unica One", sans-serif;
+    font-weight: normal;
+    color: navy;
+    font-size: 2.25rem;
+    margin: 0 0 0.5rem 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid rgba(0, 0, 128, 0.4);
+    letter-spacing: 0.04em;
+}
+
+.artifact-no {
+    font-family: "Gemunu Libre", sans-serif;
+    font-weight: 300;
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: navy;
+    opacity: 0.6;
+    margin-bottom: 0.4rem;
+}
+
+
+#slide-wrapper {
+    position: relative;
+    height: 200vh;
+
+}
+
+#slide-track {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 200vw;        
+    display: flex;
+    overflow: hidden;
+}
+
+#Container_1, #Container_3{
+    opacity: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-right: 5rem;
+    padding-left: 5rem;
+}
+
+#Container_2{
+    opacity: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 5rem;
+    padding-left: 5rem;
+}
+
+#txt_1{
+    opacity: 1;
+    font-family: "Gemunu Libre", sans-serif;
+    font-size: 1.25rem;
+    width: 50%;
+    padding-bottom: 3.5rem;
+}
+
+#txt_2{
+    font-family: "Gemunu Libre", sans-serif;
+    font-size: 1.25rem;
+    width: 50%;
+    padding-bottom: 3.5rem;
+    padding-left: 4.5rem;
+    opacity: 1;
+}
+
